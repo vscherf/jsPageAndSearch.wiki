@@ -1,21 +1,27 @@
 ## Welcome to the jsPageAndSearch wiki!
-_written by vs_
-benötigt html5, jQuery, optional: Bootstrap, jQueryUI
+_written by vs_<br />
+<p>benötigt html5, jQuery, optional: Bootstrap, jQueryUI</p>
+<p>Fügt in eine HTML-Tabelle einen Pager und/oder ein Suchfeld ein.<br />
+Der Pager kann wahlweise in der Kopf- oder Fusszeile angezeigt werden.<br />
+Das Suchfeld wird immer als erste Zeile angezeigt. Wenn eine Ausgabe der Trefferanzahl (nur gefundene Zeilen) gewünscht ist, dann wird diese immer in der Fußzeile angezeigt.<br />
+Sämtliche Elemente innerhalb des Pagingelements werden per CSS-Selektoren gestylt.<br />
+</p>
+Folgende Events sind aktiv:<br />
+Tabellenzeile des Bodys:
 
-fügt in eine HTML-Tabelle einen Pager und/oder ein Suchfeld ein
-Der Pager kann wahlweise in der Kopf- oder Fusszeile angezeigt werden.
-Das Suchfeld wird immer als erste Zeile angezeigt. Wenn eine Ausgabe der Trefferanzahl (nur gefundene Zeilen) gewünscht ist, dann wird diese immer in der Fußzeile angezeigt.
-Sämtliche Elemente innerhalb des Pagingelements werden per CSS-Selektoren gestylt.
-Folgende Events sind aktiv:
-Tabellenzeile des Bodys: Mausklick: markiert eine Zeile
-                         CTRL+Mausklick: markiert mehrere Zeilen
-Pagebuttons:             CTRL+Mausklick: zeigt alle Zeilen der Tabelle an
+* Mausklick: markiert eine Zeile
+* <CTRL+Mausklick: markiert mehrere Zeilen
+
+Pagebuttons:
+* CTRL+Mausklick: zeigt alle Zeilen der Tabelle an
+
 
 Dieses Script-Datei und die CSS-Datei im Header der Seite einbinden.
 Standardmäßig muss nur der Tabellenname übergeben werden: 
-  `fnPageAndSearch([`
-    `{ tableName: "#myTable" }`
+  `fnPageAndSearch([`<br />
+    `{ tableName: "#myTable" }`<br />
   `]`
+
 
 Die Defaults und deren Standardwerte:
 * tableName: '' //der Name der Tabelle (im jQuery-Format: '#tableName')
@@ -36,3 +42,4 @@ Die Defaults und deren Standardwerte:
 * searcherClass: "tblPageAndSearch-searchfield"             //die CSS-Klassen für das Filterfeld | Standard: 
 * matchClass: "tblPageAndSearch-match"         //die Klasse für die Markierung der gefundenen Felder | Standard: 
 * searchPlaceholder: "type text to search in table"       //der Placeholder-Text für das Suchfeld | Standard:  "type text to search in table"
+
